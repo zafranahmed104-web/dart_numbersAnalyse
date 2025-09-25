@@ -8,7 +8,7 @@
             "name": "Dart & Flutter",
             "request": "launch",
             "type": "dart",
-            "program": "calc.dart",
+            "program": "pnGen.dart",
             "console": "terminal"
         }
     ]
